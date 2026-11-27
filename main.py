@@ -68,7 +68,7 @@ def clicked(i, r, c):
         nishan = 'O'
 
 
-    if type(states[i]) == list and states[i][r][c] == '':
+    if states[i][r][c] == '':
         # 2. place the mark
         buttons[i][r][c].config(text=nishan)
         states[i][r][c] = nishan
@@ -138,3 +138,18 @@ print('...............................................')
 # print(buttons)
 # print(states)
 mainWindow.mainloop()
+
+
+            # if i < 3:
+            #     row = 0
+            # elif i < 6:
+            #     row = 3
+            # else:
+            #     row = 6
+            # col = (i % 3) * 3
+
+            # for ro in range(3):
+            #     for co in range(3):
+            #         buttons[i][ro][co].destroy()
+            #         buttons[i][ro][co] = tk.Label(text=nishan, width=7, height=3, bg=colours[colour], font = ('Calibri', ' 12'))
+            #         buttons[i][ro][co].grid(row = row + ro, column = col + co)
