@@ -15,7 +15,7 @@ sideFrame.grid(row=0, column=1, padx=10, pady=10, sticky='n')
 
 # -------------------------- INITIALIZING -------------------------- #
 colours = ['pink','light blue']
-buttons = {i : [[None for j in range(3)] for k in range(3)] for i in range(9)} #frontend display
+buttons = {i : [[None for j in range(3)] for k in range(3)] for i in range(9)} # frontend display
 states = {i : [['' for j in range(3)] for k in range(3)] for i in range(9)} # for backend computation
 p1 = True # p1 = player1 = X
 nextBoard = None
@@ -261,6 +261,7 @@ If no moves are left, the game is a draw.
 6. Hard mode: each turn has a 7 second limit.
 If time runs out, the turn passes to the opponent.''',
 font=('Calibri', 10), background='light blue', justify='left', padx=10, pady=10)
+
 rules.grid(row=2, column=0, columnspan=2, pady=10)
 
 mainWindow.mainloop() # for keeping the window open unless closed
